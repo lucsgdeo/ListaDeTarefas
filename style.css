@@ -5,8 +5,9 @@
 }
 
 body{
-    height: 100vh;
-    background-color: green;
+    min-height: 90vh;
+    background-color: rgba(216, 0, 166, 0.647);
+    padding-block: 5vh;
 
     display: flex;
     justify-content: center;
@@ -14,8 +15,8 @@ body{
 }
 
 section {
-    background-color: red;
-    height: 40vh;
+    background-color: rgb(67, 210, 254);
+    height: auto;
     width: 60vw;
 
     display: flex;
@@ -23,5 +24,62 @@ section {
     justify-content: center;
     align-items: center;
     gap: 30px;
+    padding-block: 5vh;
+
+    border-radius: 20px;
+
+    box-shadow: 20px -10px rgb(0, 0, 0)
 }
 
+li {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    font-size: 20px;
+
+    margin-bottom: 10px;
+}
+
+button {
+  padding: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  background-color: #04AA6D;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 3px #999;
+}
+
+button:active {
+  box-shadow: 0 2px #666;
+  transform: translateY(4px);
+}
+
+/* From Uiverse.io by ErzenXz */ 
+.input {
+  max-width: 220px;
+  height: 15px;
+  padding: 12px;
+  border-radius: 15px;
+  border: 1.5px solid lightgrey;
+  outline: none;
+  transition: all 0.3s cubic-bezier(0.19, 1, 0.22, 1);
+  box-shadow: 0px 0px 20px -18px;
+}
+
+.input:hover {
+  border: 2px solid lightgrey;
+  box-shadow: 0px 0px 20px -17px;
+}
+
+.input:active {
+  transform: scale(0.95);
+}
+
+.input:focus {
+  border: 2px solid grey;
+}
